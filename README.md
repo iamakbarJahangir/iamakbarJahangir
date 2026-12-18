@@ -1,10 +1,9 @@
-<p align="center">
-  <img src="docs/banner.jpg" alt="Akbar Jahangir – Unity Mobile Game Developer" width="100%">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2a8f,100:6e5aeb&height=220&section=header&text=Akbar%20Jahangir&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Unity%20Mobile%20Game%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Akbar Jahangir – Unity Mobile Game Developer">
 
-<h1 align="center">Akbar Jahangir</h1>
 <p align="center">
-  <b>Unity Mobile Game Developer</b> &nbsp;·&nbsp; Puzzle &amp; Hypercasual Games &nbsp;·&nbsp; C# &nbsp;·&nbsp; Lahore, Pakistan
+  <a href="https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=6E5AEB&center=true&vCenter=true&width=640&lines=Unity+Mobile+Game+Developer;Puzzle+%26+Hypercasual+Games;Multiplayer+Games+with+Mirror;AdMob+%E2%80%A2+Unity+IAP+%E2%80%A2+Firebase;45%2B+iOS+%26+5%2B+Google+Play+games+shipped" alt="Typing intro">
+  </a>
 </p>
 
 <p align="center">
@@ -12,6 +11,7 @@
   <a href="https://www.linkedin.com/in/akbarjahangir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@akbarjahangirdev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="mailto:jahangirakbar015@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=iamakbarJahangir&style=flat-square&color=6E5AEB&label=Profile+views" alt="Profile views">
 </p>
 
 ---
@@ -32,6 +32,10 @@ public class AkbarJahangir : UnityDeveloper
     public int GamesLiveOnGooglePlay => 5;
 }
 ```
+
+<p align="center">
+  <img src="docs/showcase.gif" alt="Animated showcase of my Unity games" width="100%">
+</p>
 
 ## What I work on
 
@@ -123,9 +127,25 @@ public class AkbarJahangir : UnityDeveloper
   <img src="https://img.shields.io/badge/NUnit-5B9A3D?style=flat-square&logoColor=white" alt="NUnit">
 </p>
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=iamakbarJahangir&theme=tokyonight&hide_border=true&background=0D1117&ring=6E5AEB&fire=6E5AEB&currStreakLabel=6E5AEB" alt="GitHub streak" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamakbarJahangir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E5AEB" alt="Top languages" height="170">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamakbarJahangir/iamakbarJahangir/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/iamakbarJahangir/iamakbarJahangir/output/github-snake.svg" alt="Contribution snake animation" width="100%">
+  </picture>
+</p>
+
 ## Contact
 
 Working on a Unity game, or need a bug fixed, ads and in-app purchases added, or a game made faster?
 I'm happy to talk.
 
 **Email:** [jahangirakbar015@gmail.com](mailto:jahangirakbar015@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [in/akbarjahangir](https://www.linkedin.com/in/akbarjahangir)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e5aeb,50:3b2a8f,100:1a1033&height=120&section=footer" width="100%" alt="">
