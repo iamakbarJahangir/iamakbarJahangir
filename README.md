@@ -1,13 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2a8f,100:6e5aeb&height=220&section=header&text=Akbar%20Jahangir&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Unity%20Mobile%20Game%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Akbar Jahangir – Unity Mobile Game Developer">
 
 <p align="center">
-  <a href="https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD">
+  <a href="https://iamakbarjahangir.github.io">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=6E5AEB&center=true&vCenter=true&width=640&lines=Unity+Mobile+Game+Developer;Puzzle+%26+Hypercasual+Games;Multiplayer+Games+with+Mirror;AdMob+%E2%80%A2+Unity+IAP+%E2%80%A2+Firebase;45%2B+iOS+%26+5%2B+Google+Play+games+shipped" alt="Typing intro">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://iamakbarjahangir.github.io"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/akbarjahangir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@akbarjahangirdev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="mailto:jahangirakbar015@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -91,6 +91,19 @@ public class AkbarJahangir : UnityDeveloper
       Card game logic built on the MVP pattern and covered by NUnit unit tests.
       <br><br>
       <code>Unity</code> <code>C#</code> <code>MVP</code> <code>NUnit</code>
+    </td>
+  </tr>
+</table>
+
+## Open source
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/iamakbarJahangir/Unity-Mobile-Toolkit">🧰 Unity Mobile Toolkit</a></h3>
+      A tested Unity package with the base systems every mobile game needs: object pooling, save system, AdMob with smart ad pacing, Unity IAP with Remove Ads, level progress, audio and events. Install with one URL in the Package Manager.
+      <br><br>
+      <code>UPM package</code> <code>28 unit tests</code> <code>AdMob</code> <code>Unity IAP</code> <code>MIT</code>
     </td>
   </tr>
 </table>
