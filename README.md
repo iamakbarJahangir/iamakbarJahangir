@@ -2,81 +2,120 @@
   <img src="docs/banner.jpg" alt="Akbar Jahangir – Unity Mobile Game Developer" width="100%">
 </p>
 
-<h2 align="center">Hi, I'm Akbar Jahangir 👋</h2>
-<p align="center"><b>Unity Mobile Game Developer · Puzzle & Hypercasual Games · C#</b></p>
+<h1 align="center">Akbar Jahangir</h1>
+<p align="center">
+  <b>Unity Mobile Game Developer</b> &nbsp;·&nbsp; Puzzle &amp; Hypercasual Games &nbsp;·&nbsp; C# &nbsp;·&nbsp; Lahore, Pakistan
+</p>
 
 <p align="center">
-  <a href="https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD"><img src="https://img.shields.io/badge/Portfolio-View%20my%20games-6E5AEB?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.youtube.com/@akbarjahangirdev"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.linkedin.com/in/akbarjahangir"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:jahangirakbar015@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/akbarjahangir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@akbarjahangirdev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="mailto:jahangirakbar015@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### 🎮 About me
+I build and ship mobile games in **Unity** and **C#**. My day-to-day work is level-based puzzle and hypercasual games: gameplay systems, UI, ads, in-app purchases, performance work and getting builds ready for the store.
 
-I build mobile games in **Unity** and **C#**: puzzle, hypercasual and casual games for Android and iOS.
+```csharp
+public class AkbarJahangir : UnityDeveloper
+{
+    public string   Role       => "Unity Mobile Game Developer";
+    public string[] Genres     => new[] { "Puzzle", "Hypercasual", "Casual" };
+    public string[] Platforms  => new[] { "Android", "iOS" };
+    public string[] Monetize   => new[] { "AdMob", "Unity IAP" };
+    public string[] Services   => new[] { "Firebase Analytics", "Firebase Auth" };
+    public string   Education  => "BS Information Technology, University of the Punjab";
 
-- 🕹️ Worked on **45+ Unity games** live on the iOS App Store and **5+ games** live on Google Play
-- 🧩 Most of my work is level-based **puzzle games** with clean UI, ads and in-app purchases
-- 🛠️ I build new games and prototypes, fix bugs, and make games run smoothly on low-end phones
-- 💰 AdMob ads, Unity IAP, Firebase Analytics and Android publishing
-- 🎓 BS Information Technology – University of the Punjab, Lahore
+    public int GamesLiveOnAppStore   => 45;   // worked on, as part of a studio team
+    public int GamesLiveOnGooglePlay => 5;
+}
+```
 
-### 🎬 Watch my work
+## What I work on
 
-<p align="center">
-  <a href="https://youtu.be/sQ9_klaQMW8">
-    <img src="https://img.youtube.com/vi/sQ9_klaQMW8/maxresdefault.jpg" alt="Watch my Unity games on YouTube" width="80%">
-  </a>
-  <br>
-  <sub>▶ Click to watch on YouTube</sub>
-</p>
+| Area | Details |
+|---|---|
+| **Game development** | New puzzle, hypercasual and endless games, from prototype to release build |
+| **Gameplay systems** | Level flow, scoring, saving progress, menus, tutorials and game feel |
+| **Monetization** | AdMob (banner, interstitial, rewarded), Unity IAP, remove-ads and coin packs |
+| **Bug fixing** | Finding and fixing crashes and broken logic in existing 2D and 3D Unity projects |
+| **Optimization** | Profiling, object pooling and draw-call work so games run well on low-end phones |
+| **Publishing** | Android builds (AAB), Firebase setup and Google Play release |
 
-### 🚀 Featured projects
+## Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/iamakbarJahangir/Sky-Flip-Stack"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Sky-Flip-Stack/main/docs/cover.jpg" alt="Sky Flip Stack"></a>
-      <b><a href="https://github.com/iamakbarJahangir/Sky-Flip-Stack">Sky Flip Stack</a></b><br>
-      Hypercasual stacking game: tap to drop, cut the overhang, chase a perfect streak.
+      <h3><a href="https://github.com/iamakbarJahangir/Sky-Flip-Stack">Sky Flip Stack</a></h3>
+      Hypercasual stacking game: one-tap drop, overhang cutting, perfect-drop streaks and rising speed.
+      <br><br>
+      <code>Unity</code> <code>C#</code> <code>Hypercasual</code> <code>Android</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/iamakbarJahangir/Cube-Runner-Game"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Cube-Runner-Game/main/docs/cover.jpg" alt="Cube Runner"></a>
-      <b><a href="https://github.com/iamakbarJahangir/Cube-Runner-Game">Cube Runner</a></b><br>
-      3D endless runner with joystick controls, coins and a pooled endless road.
+      <h3><a href="https://github.com/iamakbarJahangir/Cube-Runner-Game">Cube Runner</a></h3>
+      3D endless runner with joystick controls, coins, saved progress and a pooled endless road.
+      <br><br>
+      <code>Unity</code> <code>C#</code> <code>Object pooling</code> <code>Android</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/iamakbarJahangir/Card-Groove"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Card-Groove/main/docs/cover.jpg" alt="Card Groove"></a>
-      <b><a href="https://github.com/iamakbarJahangir/Card-Groove">Card Groove</a></b><br>
-      Rhythm card game with Perfect / Good / Miss timing and an interface-based architecture.
+      <h3><a href="https://github.com/iamakbarJahangir/Card-Groove">Card Groove</a></h3>
+      Rhythm card game with Perfect / Good / Miss timing, audio sync and ScriptableObject cards.
+      <br><br>
+      <code>Unity</code> <code>C#</code> <code>SOLID</code> <code>ScriptableObjects</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/iamakbarJahangir/Card-Player-Game"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Card-Player-Game/main/docs/cover.jpg" alt="Card Player"></a>
-      <b><a href="https://github.com/iamakbarJahangir/Card-Player-Game">Card Player</a></b><br>
-      Card game logic built with MVP and covered by NUnit tests.
+      <h3><a href="https://github.com/iamakbarJahangir/Card-Player-Game">Card Player</a></h3>
+      Card game logic built on the MVP pattern and covered by NUnit unit tests.
+      <br><br>
+      <code>Unity</code> <code>C#</code> <code>MVP</code> <code>NUnit</code>
     </td>
   </tr>
 </table>
 
-### 🧰 Tech stack
+## Showreel
 
-<p>
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
-  <img src="https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleads&logoColor=white" alt="AdMob">
-  <img src="https://img.shields.io/badge/Unity%20IAP-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity IAP">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<p align="center">
+  <a href="https://youtu.be/sQ9_klaQMW8">
+    <img src="https://img.youtube.com/vi/sQ9_klaQMW8/maxresdefault.jpg" alt="Unity games showreel on YouTube" width="75%">
+  </a>
+  <br>
+  <sub>Watch on YouTube</sub>
 </p>
 
-### 📫 Let's work together
+## How I write code
 
-Have a Unity game idea, a bug to fix, or a game that needs ads and in-app purchases?
-Email me at **jahangirakbar015@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/akbarjahangir).
+- **Clean structure:** SOLID principles, MVP and interface-based design, so features are easy to change
+- **Data-driven content:** ScriptableObjects for levels, cards and settings instead of hard-coded values
+- **Performance first:** object pooling, fewer allocations in `Update`, and checks with the Unity Profiler
+- **Tested logic:** NUnit tests for core game rules where it matters
+- **Version control:** Git and GitHub, with readable commits and a README for every project
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,cs,firebase,androidstudio,visualstudio,git,github&theme=dark" alt="Unity, C#, Firebase, Android Studio, Visual Studio, Git, GitHub">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleads&logoColor=white" alt="AdMob">
+  <img src="https://img.shields.io/badge/Unity%20IAP-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity IAP">
+  <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play">
+  <img src="https://img.shields.io/badge/TextMesh%20Pro-333333?style=flat-square&logo=unity&logoColor=white" alt="TextMesh Pro">
+  <img src="https://img.shields.io/badge/NUnit-5B9A3D?style=flat-square&logoColor=white" alt="NUnit">
+</p>
+
+## Contact
+
+Working on a Unity game, or need a bug fixed, ads and in-app purchases added, or a game made faster?
+I'm happy to talk.
+
+**Email:** [jahangirakbar015@gmail.com](mailto:jahangirakbar015@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [in/akbarjahangir](https://www.linkedin.com/in/akbarjahangir)
