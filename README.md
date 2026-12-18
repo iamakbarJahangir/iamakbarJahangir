@@ -131,7 +131,7 @@ public class AkbarJahangir : UnityDeveloper
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=iamakbarJahangir&theme=tokyonight&hide_border=true&background=0D1117&ring=6E5AEB&fire=6E5AEB&currStreakLabel=6E5AEB" alt="GitHub streak" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamakbarJahangir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E5AEB" alt="Top languages" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamakbarJahangir&layout=compact&hide=shaderlab,hlsl,html,java&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E5AEB" alt="Top languages" height="170">
 </p>
 
 <p align="center">
