@@ -42,11 +42,21 @@ public class AkbarJahangir : UnityDeveloper
 | **Monetization** | AdMob (banner, interstitial, rewarded), Unity IAP, remove-ads and coin packs |
 | **Bug fixing** | Finding and fixing crashes and broken logic in existing 2D and 3D Unity projects |
 | **Optimization** | Profiling, object pooling and draw-call work so games run well on low-end phones |
+| **Multiplayer** | Local multiplayer with Mirror: LAN / hotspot discovery, host-authoritative gameplay and AI bots |
 | **Publishing** | Android builds (AAB), Firebase setup and Google Play release |
 
 ## Featured work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/iamakbarJahangir/Last-Stand-Battle-Royale"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Last-Stand-Battle-Royale/main/docs/cover.jpg" alt="Last Stand – Offline Multiplayer Battle Royale"></a>
+      <h3><a href="https://github.com/iamakbarJahangir/Last-Stand-Battle-Royale">Last Stand – Offline Multiplayer Battle Royale</a></h3>
+      A 3D battle royale for Android: 1–4 players over hotspot or Wi-Fi with no internet, AI bots on three difficulty levels, a shrinking safe zone, loot and Solo / Duo / Squad modes.
+      <br><br>
+      <code>Unity 6</code> <code>C#</code> <code>Mirror</code> <code>Multiplayer</code> <code>Bot AI</code> <code>URP</code> <code>Android</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/iamakbarJahangir/Sky-Flip-Stack"><img src="https://raw.githubusercontent.com/iamakbarJahangir/Sky-Flip-Stack/main/docs/cover.jpg" alt="Sky Flip Stack"></a>
